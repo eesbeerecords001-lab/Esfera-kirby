@@ -1,0 +1,16 @@
+{
+  "textures": {
+    "all": "minecraft:block/stone",
+    "particle": "minecraft:block/stone"
+  },
+  "elements": [
+    { "from": [2, 3, 4], "to": [14, 9, 12],
+      "faces": { "north": {"texture":"#all"}, "south": {"texture":"#all"}, "east": {"texture":"#all"}, "west": {"texture":"#all"}, "up": {"texture":"#all"}, "down": {"texture":"#all"} } },
+    { "from": [4, 3, 2], "to": [12, 9, 14],
+      "faces": { "north": {"texture":"#all"}, "south": {"texture":"#all"}, "east": {"texture":"#all"}, "west": {"texture":"#all"}, "up": {"texture":"#all"}, "down": {"texture":"#all"} } },
+    { "from": [5, 0, 5], "to": [11, 12, 11],
+      "faces": { "north": {"texture":"#all"}, "south": {"texture":"#all"}, "east": {"texture":"#all"}, "west": {"texture":"#all"}, "up": {"texture":"#all"}, "down": {"texture":"#all"} } },
+    { "from": [3, 2, 3], "to": [13, 10, 13],
+      "faces": { "north": {"texture":"#all"}, "south": {"texture":"#all"}, "east": {"texture":"#all"}, "west": {"texture":"#all"}, "up": {"texture":"#all"}, "down": {"texture":"#all"} } }
+  ]
+}

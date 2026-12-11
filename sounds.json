@@ -1,0 +1,9 @@
+{
+  "esfera_kirby": {
+    "category": "block",
+    "subtitle": "subtitles.esferakirby.esfera_kirby",
+    "sounds": [
+      { "name": "esferakirby:esfera_kirby", "stream": true }
+    ]
+  }
+}
