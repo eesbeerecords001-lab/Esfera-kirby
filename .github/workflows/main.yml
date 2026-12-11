@@ -11,8 +11,12 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
-      - run: chmod +x gradlew && ./gradlew build
+      - name: Descomprimir proyecto
+        run: unzip -q ./*.zip
+      - name: Compilar
+        working-directory: esferakirby
+        run: chmod +x gradlew && ./gradlew build
       - uses: actions/upload-artifact@v4
         with:
           name: esferakirby-jar
-          path: build/libs/*.jar
+          path: esferakirby/build/libs/*.jar
